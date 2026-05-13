@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.env
+venv/
+.vscode/
+*.mp4
+*.mp3
+*.wav
+*.jpg
+*.png
+# 屏蔽掉所有音视频和图片，GitHub 只存代码，不存素材
